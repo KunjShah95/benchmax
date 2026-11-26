@@ -203,3 +203,8 @@ See `reports/REPORT.md` for results, the full trade-off analysis, and the
 backend-selection guide.
 
 ---\n\nCase study and write-up: [kunjshah.in/projects/benchmax](https://kunjshah.in/projects/benchmax). Built by [Kunj Shah](https://kunjshah.in).
+
+---
+Built by [Kunj Shah](https://kunjshah.in), AI engineer in Ahmedabad.
+[See the shipped-project portfolio and 138+ merged PRs (67 public)](https://kunjshah.in/proof-of-work).
+Available for [fixed-scope AI agent projects](https://kunjshah.in/hire-ai-agent-developer).
